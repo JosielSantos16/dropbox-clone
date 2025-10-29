@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICODE - Avell</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div class="logo">
+        <img src="./dropbox.png" alt="Logo" width="40" />
+      </div>
+      <nav class="menu">
+        <h3>Arquivos</h3>
+        <ul>
+          <li data-type="all">Meus arquivos</li>
+          <li data-type="shared">Compartilhamento</li>
+          <li data-type="requests">Solicitações de arquivo</li>
+          <li data-type="deleted">Arquivos excluídos</li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <div class="breadcrumb" id="breadcrumb">Raiz</div>
+        <div class="search">
+          <input type="text" placeholder="Buscar" />
+        </div>
+      </header>
+
+      <section class="files"></section>
+
+      <aside class="actions">
+        <button id="enviar_arquivo">Enviar arquivos</button>
+        <button class="btn nova-pasta">Nova Pasta</button>
+        <button class="btn renomear">Renomear</button>
+        <button class="btn danger">Excluir</button>
+
+        <input type="file" id="arquivos" multiple style="display:none" />
+      </aside>
+    </main>
+  </div>
+
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
